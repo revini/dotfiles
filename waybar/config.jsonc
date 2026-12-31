@@ -1,0 +1,58 @@
+{
+    "layer": "top",
+    "modules-left": ["sway/workspaces", "sway/mode", "pulseaudio", "pulseaudio/slider"],
+    "modules-center": ["sway/window"],
+    "modules-right": ["cpu","memory","network","battery", "clock"],
+    "sway/window": {
+        "max-length": 50
+    },
+    "cpu": {
+        "interval": 2,
+        "format": "{usage}% CPU"
+    },
+    "memory": {
+        "interval": 5,
+        "format": "{percentage}% MEM"
+    },
+    "network": {
+        "format-wifi": "WIFI - {essid}",
+        "format-ethernet": "LAN",
+        "format-disconnected": "NO NET",
+        "tooltip-format": "{ifname} {ipaddr}"
+    },
+    "pulseaudio": {
+        "format": "VOL {volume}%",
+        "format-muted": "MUTE",
+        "scroll-step": 5,
+        "on-click": "pavucontrol"
+    },
+    "pulseaudio/slider": {
+        "min": 0,
+        "max": 100,
+        "orientation": "horizontal"
+    },
+    "battery": {
+        "format": "{capacity}% {icon}",
+        "format-icons": ["", "", "", "", ""],
+	"format-charging": "{capacity}% ",
+	"format-full": "{capacity}% FULL"
+    },
+    "clock": {
+        "format-alt": "{:%a, %d. %b  %H:%M}",
+	"tooltip-format": "<tt><small>{calendar}</small></tt>",
+	"calendar": {
+		"mode": "year",
+		"mode-mon-col": 3,
+		"weeks-pos": "right",
+		"first-day-of-week": 1,
+		"on-scroll": 1,
+		"format": {
+			"months": "<span color='#fcfcfc'><b>{}</b></span>",
+			"days": "<span color='#fcfcfc'><b>{}</b></span>",
+			"weeks": "<span color='#fae793'><b>W{}</b></span>",
+			"weekdays": "<span color='#ffcc66'><b>{}</b></span>",
+			"today": "<span color='#f54c4c'><b><u>{}</u></b></span>"
+		}
+	}
+    }
+}

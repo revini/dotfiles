@@ -1,0 +1,30 @@
+[Default Applications]
+# mp3 m4a wav
+audio/mpeg=mpv.desktop
+audio/mp4=mpv.desktop
+audio/vnd.wave=mpv.desktop
+
+# mp4 mov mkv webm
+video/mp4=mpv.desktop
+video/quicktime=mpv.desktop
+video/matroska=mpv.desktop
+video/webm=mpv.desktop
+video/H264=mpv.desktop
+
+# gif jpeg svg heif bmp png webp
+image/gif=swayimg.desktop
+image/jpeg=swayimg.desktop
+image/svg+xml=swayimg.desktop
+image/heif=swayimg.desktop
+image/bmp=swayimg.desktop
+image/png=swayimg.desktop
+image/webp=swayimg.desktop
+
+# pdf html 
+application/pdf=org.pwmt.zathura.desktop
+text/html=firefox.desktop
+
+# http https
+x-scheme-handler/http=firefox.desktop
+x-scheme-handler/https=firefox.desktop
+

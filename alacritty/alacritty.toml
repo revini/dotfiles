@@ -1,0 +1,6 @@
+[general]
+working_directory = "/home/user/Desktop"
+
+[window]
+padding = { x = 3 , y = 2 }
+dynamic_padding = true
