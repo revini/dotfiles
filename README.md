@@ -19,7 +19,7 @@ sudo systemctl enable ufw
 - The wallpaper is from [KDE](https://commons.wikimedia.org/wiki/File:Safe_Landing.jpg)
 
 > [!NOTE] 
-> It was ment for daily driving not ricing
+> It was meant for daily driving not ricing
 
 <p align="center">
   $\color{gray}{\textsf{Thank you for reading. Bye 2026}}$
